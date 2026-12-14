@@ -11,13 +11,6 @@
 【HappyWan】限时折扣：5.8折！  
 🎁 通过 [glidea专属链接注册](https://metaso.cn/minimax-h3/?s=glidea)，即可领取赠送额度及专属优惠。
 
-<a href="https://go.apimart.ai/gh-banana-prompt-quicker">
-  <img src="images/apimart-sponsor.jpg" width="800" alt="APIMart AI image and video generation API">
-</a>
-
-感谢 [APIMart](https://go.apimart.ai/gh-banana-prompt-quicker) 赞助了本项目！APIMart 是专注 AI 图片/视频生成的低价 API 平台，GPT-Image-2 低至 $0.006/张，1 美元可出图 160+ 张。图片、视频一套异步 API 通吃，提交任务拿 ID、回调取结果，跑批万张不超时、换模型不改代码。按量付费、无月费，通过[此注册链接](https://go.apimart.ai/gh-banana-prompt-quicker)注册即可开用。
-
-
 ---
 
 直接商店安装: https://chromewebstore.google.com/detail/banana-prompt-quicker/hgfgfocicepifbolifedlokjkknigoid?authuser=0&hl=zh-CN
